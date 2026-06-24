@@ -1,4 +1,4 @@
-# Hi, I'm Abdalaziz Safi 👋
+# Hi, I'm Abdalaziz Safi 👋 
 
 Software Engineering student at Al-Zaytoonah University of Jordan, expected to graduate in the first semester of 2026–2027.
 Completed the Full Stack Web Development pathway at Al-Hussein Technical University (HTU).
