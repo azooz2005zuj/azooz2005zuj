@@ -35,11 +35,11 @@ Completed the Full Stack Web Development pathway at Al-Hussein Technical Univers
 
 | Project | Tech | Description |
 |---------|------|-------------|
-| [Student Enrollment System](./student-enrollment-oracle) | Oracle PL/SQL | Database with stored procedures & packages for managing course enrollments |
-| [Cafeteria Ordering System](./cafeteria-system) | Oracle SQL + ADF | Full DB design with ER diagram, queries, and Oracle ADF web application |
-| [Full-Stack Web App](./aspnet-mvc-app) | ASP.NET Core MVC | E-commerce style app: products, cart, favorites, users & employees |
-| [Employee & Product Manager](./java-oop-system) | Java + NetBeans | Console-based OOP system for managing employees and products |
-| [Rose Flower Boutique](https://azooz2005.github.io/roseflowerboutque/) | HTML + CSS + JS | Responsive e-commerce website |
+| [Student Enrollment System](https://github.com/azooz2005zuj/student-enrollment-oracle) | Oracle PL/SQL | Database with stored procedures & packages for managing course enrollments |
+| [Cafeteria Ordering System](https://github.com/azooz2005zuj/cafeteria-system) | Oracle SQL + ADF | Full DB design with ER diagram, queries, and Oracle ADF web application |
+| [Full-Stack Web App](https://github.com/azooz2005zuj/aspnet-mvc-app) | ASP.NET Core MVC | E-commerce style app: products, cart, favorites, users & employees |
+| [Employee & Product Manager](https://github.com/azooz2005zuj/java-oop-system) | Java + NetBeans | Console-based OOP system for managing employees and products |
+| [Rose Flower Boutique](https://azooz2005zuj.github.io/roseflowerboutque/) | HTML + CSS + JS | Responsive e-commerce website |
 
 ---
 
